@@ -33,13 +33,6 @@ Click the Violentmonkey (or Tampermonkey) icon while on `meetup.com` and select 
 - Firefox (Violentmonkey, Tampermonkey)
 - Chrome / Edge / Brave (Violentmonkey, Tampermonkey)
 
-## Optional: Publish on Greasy Fork with Auto-Sync
-
-1. Sign in at [greasyfork.org](https://greasyfork.org/) and open **Account -> Post a script**.
-2. Choose **Import from URL** and paste:
-   `https://raw.githubusercontent.com/codingismynewgaming/meetup-native-dark-mode/main/meetup-native-dark-mode.user.js`
-3. Enable automatic sync (or connect a GitHub webhook) so Greasy Fork updates whenever you push a new version here.
-
 ## Reporting Contrast Issues
 
 Meetup updates its frontend regularly. If a page, banner, or button has broken contrast, open an [issue](https://github.com/codingismynewgaming/meetup-native-dark-mode/issues) with the page URL and a screenshot.
